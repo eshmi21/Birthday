@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #170b22, #35102d);
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    width: 250px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rose {
+    position: relative;
+    animation: sway 3s ease-in-out infinite;
+}
+
+.stem {
+    position: absolute;
+    width: 7px;
+    height: 180px;
+    background: linear-gradient(to right, #14532d, #42a34a);
+    top: 90px;
+    left: -3px;
+    border-radius: 10px;
+}
+
+.leaf {
+    position: absolute;
+    width: 65px;
+    height: 30px;
+    background: #238b45;
+    border-radius: 100% 0 100% 0;
+}
+
+.leaf.left {
+    top: 190px;
+    left: -60px;
+    transform: rotate(20deg);
+}
+
+.leaf.right {
+    top: 225px;
+    left: 0;
+    transform: rotate(160deg);
+}
+
+.flower {
+    position: absolute;
+    top: -60px;
+    left: -65px;
+    width: 130px;
+    height: 130px;
+    animation: bloom 3s ease-out forwards;
+}
+
+.petal {
+    position: absolute;
+    width: 65px;
+    height: 85px;
+    background: radial-gradient(circle at 40% 30%, #ff9aa9, #e60046 70%);
+    border-radius: 50% 50% 40% 40%;
+    transform-origin: bottom center;
+    box-shadow: 0 0 12px #ff426b;
+}
+
+.petal:nth-child(1) {
+    transform: rotate(0deg);
+}
+
+.petal:nth-child(2) {
+    transform: rotate(60deg);
+}
+
+.petal:nth-child(3) {
+    transform: rotate(120deg);
+}
+
+.petal:nth-child(4) {
+    transform: rotate(180deg);
+}
+
+.petal:nth-child(5) {
+    transform: rotate(240deg);
+}
+
+.petal:nth-child(6) {
+    transform: rotate(300deg);
+}
+
+.center {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle, #ffcc33, #c2183a);
+    border-radius: 50%;
+    top: 45px;
+    left: 45px;
+    z-index: 5;
+}
+
+h2 {
+    position: absolute;
+    bottom: -70px;
+    width: 300px;
+    text-align: center;
+    color: #ffb6c9;
+    font-family: cursive;
+    font-size: 22px;
+    text-shadow: 0 0 12px pink;
+}
+
+@keyframes bloom {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+@keyframes sway {
+    0%, 100% {
+        transform: rotate(-4deg);
+    }
+    50% {
+        transform: rotate(4deg);
+    }
+}
